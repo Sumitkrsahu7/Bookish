@@ -1,0 +1,173 @@
+[
+  {
+    "legacy_mongo_id": "6730819411000b237b46997b",
+    "legacy_id": 1,
+    "title": "The Adventures of Wonder",
+    "description": "An exciting journey into uncharted territories.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?love"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46997c",
+    "legacy_id": 2,
+    "title": "Classic Literature Collection",
+    "description": "A timeless compilation of literary masterpieces.",
+    "price": 10,
+    "category": "Literature",
+    "image": "https://picsum.photos/300/300?forest"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46997d",
+    "legacy_id": 3,
+    "title": "The Amazing Adventures of Capybara",
+    "description": "A comic journey of an unusual hero.",
+    "price": 20,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?earth"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46997e",
+    "legacy_id": 4,
+    "title": "Anime Legends",
+    "description": "The best of anime in one comprehensive book.",
+    "price": 50,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?planet"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46997f",
+    "legacy_id": 5,
+    "title": "Manhwa Universe",
+    "description": "Explore the vivid world of Korean comics.",
+    "price": 35,
+    "category": "Manhwa",
+    "image": "https://picsum.photos/300/300?person"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469980",
+    "legacy_id": 6,
+    "title": "Sci-Fi Chronicles",
+    "description": "Travel to the future with thrilling sci-fi tales.",
+    "price": 70,
+    "category": "Sci-Fi",
+    "image": "https://picsum.photos/300/300?lion"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469981",
+    "legacy_id": 7,
+    "title": "Romantic Comedies",
+    "description": "Heartwarming stories of love and laughter.",
+    "price": 100,
+    "category": "Romantic",
+    "image": "https://picsum.photos/300/300?greyscale"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469982",
+    "legacy_id": 8,
+    "title": "Laughter Therapy",
+    "description": "A collection of side-splitting comedy stories.",
+    "price": 70,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?women"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469983",
+    "legacy_id": 9,
+    "title": "Cricket Legends",
+    "description": "A deep dive into the lives of cricket legends.",
+    "price": 10,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?girl"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469984",
+    "legacy_id": 10,
+    "title": "Mystery and Thrills",
+    "description": "An anthology of the most suspenseful thrillers.",
+    "price": 30,
+    "category": "Thriller",
+    "image": "https://picsum.photos/300/300?man"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469985",
+    "legacy_id": 11,
+    "title": "Horror Stories to Tell in the Dark",
+    "description": "Chilling tales that will keep you up at night.",
+    "price": 50,
+    "category": "Horror",
+    "image": "https://picsum.photos/300/300?movies"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469986",
+    "legacy_id": 12,
+    "title": "Love Stories Across Time",
+    "description": "Romantic tales that transcend eras.",
+    "price": 90,
+    "category": "Love",
+    "image": "https://picsum.photos/300/300?socialmedia"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469987",
+    "legacy_id": 13,
+    "title": "Free Poems of Beauty",
+    "description": "A poetic celebration of love and beauty.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?beauty"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469988",
+    "legacy_id": 14,
+    "title": "Kindness: A Book of Stories",
+    "description": "Heartwarming stories that inspire kindness.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://picsum.photos/300/300?kind"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b469989",
+    "legacy_id": 15,
+    "title": "Animal Kingdom",
+    "description": "A journey into the world of amazing animals.",
+    "price": 140,
+    "category": "Nature",
+    "image": "https://picsum.photos/300/300?animal"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46998a",
+    "legacy_id": 16,
+    "title": "Humanity Chronicles",
+    "description": "Exploring the essence of humanity.",
+    "price": 290,
+    "category": "Philosophy",
+    "image": "https://picsum.photos/300/300?human/grey"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46998b",
+    "legacy_id": 17,
+    "title": "The Art of Driving",
+    "description": "An introspective guide to car culture.",
+    "price": 190,
+    "category": "Automobile",
+    "image": "https://picsum.photos/300/300?car/grey"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46998c",
+    "legacy_id": 18,
+    "title": "Elephants and Their World",
+    "description": "Insightful stories about one of nature's giants.",
+    "price": 110,
+    "category": "Nature",
+    "image": "https://picsum.photos/300/300?elephant/grey"
+  },
+  {
+    "legacy_mongo_id": "6730819411000b237b46998d",
+    "legacy_id": 19,
+    "title": "The Mystical World of Snakes",
+    "description": "Understanding the fascinating world of snakes.",
+    "price": 180,
+    "category": "Nature",
+    "image": "https://picsum.photos/300/300?snake/grey"
+  }
+]
